@@ -2,7 +2,7 @@
 
 ## Descripción del Proyecto
 
-Barrio Tycoon es un juego de simulación y gestión criminal ambientado en una ciudad dividida en dos barrios enfrentados. Inspirado en juegos como Retro Rewind - Video Store Simulator y Schedule 1, el jugador comenzará controlando pequeños puestos en un rastro callejero mientras expande progresivamente el poder económico y social de su familia.
+Urban Market Simulator es un juego de simulación y gestión criminal ambientado en una ciudad dividida en dos barrios enfrentados. Inspirado en juegos como Retro Rewind - Video Store Simulator y Schedule 1, el jugador comenzará controlando pequeños puestos en un rastro callejero mientras expande progresivamente el poder económico y social de su familia.
 
 El juego mezcla:
 - Simulación económica
